@@ -1,0 +1,67 @@
+:root {
+    --cor-principal: navy;
+    --cor-fundo: beige;
+    --cor-texto: rgb(43, 43, 43);
+}
+
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: var(--cor-principal);
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+span {
+    color: green;
+}
+
+.sobre {
+    font-family: Arial;
+    border: 1px solid;
+    width: 80%;
+    padding: 2em;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid gray;
+    
+}
+
+
+section > h2 {
+    border-bottom: 2px solid var(--cor-principal);
+}
+
+img[alt] {
+    border: 3px solid var(--cor-principal);
+}
+
+a:hover {
+    color: var(--cor-principal);
+}
+
+li:first-child {
+    font-weight: bold;
+}
+
+li::before {
+    content: "> ";
+}
+
+
+header {
+    height: 20vh;
+}
